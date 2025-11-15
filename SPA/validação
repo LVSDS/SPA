@@ -1,0 +1,24 @@
+export function validateForm() {
+    const nome = document.getElementById("nome");
+    const email = document.getElementById("email");
+    const erroTexto = document.getElementById("erroTexto");
+
+    if (!nome.value) {
+        erroTexto.textContent = "O nome é obrigatório!";
+        return false;
+    }
+
+    if (!email.value || !email.value.includes("@")) {
+        erroTexto.textContent = "Email inválido!";
+        return false;
+    }
+
+    erroTexto.textContent = "Enviado com sucesso!";
+    return true;
+}
+
+document.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    validateForm();
+});

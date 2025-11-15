@@ -1,0 +1,33 @@
+import { validateForm } from "./formValidation.js";
+
+export const templates = {
+    home: () => `
+        <h1>Bem-vindo à SPA</h1>
+        <p>Essa é uma Single Page Application simples feita em JavaScript.</p>
+    `,
+
+    formulario: () => `
+        <h1>Formulário</h1>
+
+        <form id="meuForm">
+            <label>Nome:</label><br>
+            <input type="text" id="nome"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" id="email"><br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="erroTexto" style="color:red; margin-top:10px;"></p>
+    `,
+
+    sobre: () => `
+        <h1>Sobre</h1>
+        <p>Projeto SPA.</p>
+    `
+};
+
+export function loadTemplates() {
+    console.log("Templates carregados!");
+}

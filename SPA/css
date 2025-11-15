@@ -1,0 +1,14 @@
+meu-projeto-spa/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── app.js
+│   ├── router.js
+│   ├── templates.js
+│   └── formValidation.js
+│
+└──

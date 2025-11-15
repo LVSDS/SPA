@@ -1,0 +1,13 @@
+import { templates } from "./templates.js";
+
+export function router() {
+    const page = window.location.hash.replace("#", "") || "home";
+
+    const app = document.getElementById("app");
+
+    if (templates[page]) {
+        app.innerHTML = templates[page]();
+    } else {
+        app.innerHTML = "<h2>Página não encontrada</h2>";
+    }
+}
